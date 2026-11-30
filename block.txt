@@ -9,8 +9,8 @@
 !---goseries4k.com---
 ##.vipx-grid
 
-24-hdc.com##.adl
-24-hdc.com##.adcen
-24-hdc.com##.adhl
-24-hdc.com###yout
-24-hdc.com##aside[class="ad"]
+##.adl
+##.adcen
+##.adhl
+###yout
+##aside[class="ad"]
