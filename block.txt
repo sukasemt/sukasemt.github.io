@@ -10,6 +10,10 @@
 ##.vipx-grid
 
 !---24-HD---
+##a[href*="/link_to.php?url="]
+/link_to.php?url=
+##img[alt="BT-1"]
+##img[alt="BNG55"]
 ##.adt
 ##.adl
 ##.adcen
