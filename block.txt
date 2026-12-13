@@ -10,6 +10,7 @@
 ##.vipx-grid
 
 !---24-HD---
+##.adt
 ##.adl
 ##.adcen
 ##.adhl
